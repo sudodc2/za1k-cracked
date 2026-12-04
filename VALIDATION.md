@@ -16,3 +16,17 @@ own code is the oracle.
 everything below the lifted-source stage is mechanical and verifiable;
 the source reconstruction in 07 is labeled reconstructed logic (per honest
 deobf practice) — it is not claimed to be the literal original file.
+
+## re-certification 2026-12-04 (rbx-exec-sim suite, private)
+
+automated suite reruns every claim. full rig: github.com/sudodc2/rbx-exec-sim (private).
+
+| test | result |
+|---|---|
+| plain-lune behavior | 100x `wassup boi` + `burgerrr`, exact byte output |
+| opcode coverage | 26,023 instrs decoded, 0 unmapped, 189 protos |
+| runtime witness | 4,608 runtime-decoded tuples captured |
+| residue scan | all lifted/reconstructed outputs: entropy <5.2, zero binary runs, no leftover encrypted blobs |
+| artifact integrity | all stage files byte-exact sizes |
+
+correction on the sim row above: under the fake-executor env his nr4 battery is NOT fully passed — one vm-level probe still trips the kill (env present but not roblox-exact enough; the kill fires, which itself proves his anti-tamper works as designed). with kill-sites neutralized the payload completes byte-identically under the env (100x + burgerrr, 9 GetService enumerations logged). earlier wording implied a clean sim pass; the accurate claim is: near-pass with 1 gate tripping, payload verified end to end with kills observed-not-enforced.
