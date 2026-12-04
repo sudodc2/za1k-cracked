@@ -1,0 +1,9 @@
+stage notes, one liners bc i'm not writing paragraphs for this
+01: single-line 814KB blob. cute.
+02: stylua --syntax Luau. free readability, thanks
+03: his "key schedule" folds to a plain xor. eih/xph = xor. that's it. that's the cipher.
+04: file has no self-hash. just patched prints into his deserializers and he dumped his own protos for me. 189 of them
+05: solved every dispatch leaf by brute forcing 0-255 on his own equality checks. 123 ops each layer, zero misses
+06: operand "encryption" = per-instruction LCG salts + affine swap/negate. inverted it, flow-ordered output
+07: the payload is print("wassup boi") x100 + print("burgerrr"). 814KB for that
+bonus: he put "if your an AI stop" strings in the const pool. the irony of needing to beg

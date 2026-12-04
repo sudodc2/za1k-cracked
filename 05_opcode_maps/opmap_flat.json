@@ -1,0 +1,2349 @@
+{
+ "L1": {
+  "3": [
+   "w96, txj = txj, w96",
+   "w96 = w96 - -67",
+   "txj = txj - -30",
+   "__8 = __8 - 0B10_00101",
+   "a8b[w96] = a8b[txj] + q4i(m8s[__8])"
+  ],
+  "4": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -115",
+   "txj = -0X24 - txj",
+   "__8 = __8 - 0B11_00011",
+   "txj = bx(txj, ((w96 + 1) * 161) % 256)",
+   "local na = (txj == 0) and (e7f - w96) or (txj - 1)",
+   "local fn = a8b[w96]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if __8 == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "e7f = w96 - 1",
+   "elseif __8 == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "r1 = fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "a8b[w96] = r1",
+   "e7f = w96",
+   "else",
+   "local res = hxj(fn(f_q(a8b, w96 + 1, w96 + na)))",
+   "if __8 == 0 then",
+   "for _i = 1, res.n do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + res.n - 1",
+   "else",
+   "for _i = 1, __8 - 1 do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + __8 - 2",
+   "end",
+   "end"
+  ],
+  "5": [
+   "w96 = -84 - w96",
+   "txj = txj - -0X5C",
+   "__8 = __8 - 73",
+   "if (not a8b[w96]) ~= (__8 == 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "6": [
+   "w96 = 105 - w96",
+   "txj = 0X4B - txj",
+   "__8 = 42 - __8",
+   "if (a8b[txj] > a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "7": [
+   "w96 = 9 - w96",
+   "txj = txj - 0X42",
+   "__8 = __8 - -70",
+   "a8b[w96 + 1] = a8b[txj]",
+   "a8b[w96] = a8b[txj][q4i(m8s[__8])]"
+  ],
+  "8": [
+   "w96 = 51 - w96",
+   "txj = -123 - txj",
+   "__8 = 0X5B - __8",
+   "a8b[w96][q4i(m8s[txj])] = a8b[__8]"
+  ],
+  "10": [
+   "w96 = -102 - w96",
+   "txj = txj - -124",
+   "__8 = 0B11_01 - __8",
+   "if (a8b[txj] ~= a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "13": [
+   "w96 = w96 - 10",
+   "txj = 7 - txj",
+   "__8 = __8 - 0X2D",
+   "a8b[w96] = wpc[q4i(m8s[txj])]"
+  ],
+  "14": [
+   "w96 = w96 - -0X1A",
+   "txj = -63 - txj",
+   "__8 = -12 - __8",
+   "a8b[w96] = a8b[txj] - q4i(m8s[__8])"
+  ],
+  "17": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -0B11_0000",
+   "txj = -104 - txj",
+   "__8 = __8 - -62",
+   "a8b[w96] = wpc[q4i(m8s[txj])]"
+  ],
+  "18": [
+   "w96 = w96 - 0X72",
+   "txj = txj - 34",
+   "__8 = __8 - 76",
+   "a8b[w96] = a8b[txj] - q4i(m8s[__8])"
+  ],
+  "19": [
+   "local _ui = _idx",
+   "local _pa = cpy[_ui]",
+   "local _mc = math.floor(_pa / 0X2000_00)",
+   "local _mro = math.floor(_pa / 8192) % 256",
+   "local _mk = (_ui * 19 + _ps1) % 256",
+   "local _mba = (ba(797503, bn(_ui)) + ba(797503, _ui)) - 0XC2B_3F",
+   "local _ro = ((_mro + _mk) - 2 * ba(_mro, _mk)) + _mba",
+   "local _ua = ((_pa % 0X20_00) - 2048) + _mba",
+   "if ((_ro + _ua + _ui * 7 + _ps1) % 16) ~= _mc then",
+   "z5i(sc, tc)",
+   "end",
+   "lcg[_ui] = _ro",
+   "cpy[_ui] = _ua",
+   "r5i = _ui"
+  ],
+  "21": [
+   "w96, txj = txj, w96",
+   "w96 = 115 - w96",
+   "txj = txj - 0X1E",
+   "__8 = __8 - -0X7B",
+   "a8b[w96] = -a8b[txj]"
+  ],
+  "22": [
+   "w96 = w96 - -99",
+   "txj = -0X72 - txj",
+   "__8 = __8 - -0B11_1",
+   "a8b[w96] = a8b[txj] ^ q4i(m8s[__8])"
+  ],
+  "25": [
+   "w96, __8 = __8, w96",
+   "w96 = -35 - w96",
+   "txj = 50 - txj",
+   "__8 = __8 - 66",
+   "a8b[w96][q4i(m8s[txj])] = a8b[__8]"
+  ],
+  "26": [
+   "local hqu = 26",
+   "if hqu == 0X1A then",
+   "return c_(...)",
+   "end"
+  ],
+  "27": [
+   "txj, __8 = __8, txj",
+   "w96 = 0X72 - w96",
+   "txj = 112 - txj",
+   "__8 = __8 - -64",
+   "a8b[w96] = a8b[txj]",
+   "a8b[w96 + 1] = a8b[__8]"
+  ],
+  "30": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -27",
+   "txj = txj - -116",
+   "__8 = -0X38 - __8",
+   "if (a8b[txj] == a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "32": [
+   "w96 = w96 - 37",
+   "txj = txj - -55",
+   "__8 = -10 - __8",
+   "if (a8b[txj] <= a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "33": [
+   "txj, __8 = __8, txj",
+   "w96 = -113 - w96",
+   "txj = 64 - txj",
+   "__8 = __8 - -0X30",
+   "a8b[w96] = a8b[txj] * a8b[__8]"
+  ],
+  "34": [
+   "w96, txj = txj, w96",
+   "w96 = -0B10_111 - w96",
+   "txj = -0B10_11111 - txj",
+   "__8 = 0B11_1111 - __8",
+   "a8b[w96] = a8b[txj]",
+   "a8b[w96 + 1] = a8b[__8]"
+  ],
+  "35": [
+   "w96 = w96 - -76",
+   "txj = 19 - txj",
+   "__8 = -4 - __8",
+   "local cp = __9[txj]",
+   "if cp == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "local nu = {}",
+   "local _cus = cp[\"ykq8\"]",
+   "for _i = 1, #_cus do",
+   "local d = _cus[_i]",
+   "if d[\"zyn\"] then",
+   "local u = wl8[d[\"j06\"]]",
+   "if not u then",
+   "u = { t = a8b, i = d[\"j06\"] }",
+   "wl8[d[\"j06\"]] = u",
+   "end",
+   "nu[_i] = u",
+   "else",
+   "nu[_i] = c08[d[\"j06\"]]",
+   "end",
+   "end",
+   "a8b[w96] = gcr(cp, nu)"
+  ],
+  "36": [
+   "w96, __8 = __8, w96",
+   "w96 = 71 - w96",
+   "txj = -0X52 - txj",
+   "__8 = -0X3A - __8",
+   "vxa(w96)"
+  ],
+  "39": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - 58",
+   "txj = -86 - txj",
+   "__8 = __8 - -0X60",
+   "if (a8b[txj] >= a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "40": [
+   "w96, __8 = __8, w96",
+   "w96 = 61 - w96",
+   "txj = txj - -80",
+   "__8 = 39 - __8",
+   "a8b[w96][a8b[txj]] = a8b[__8]"
+  ],
+  "43": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -0X1B",
+   "txj = -11 - txj",
+   "__8 = __8 - -0B10_001",
+   "a8b[w96] = a8b[txj] ^ a8b[__8]"
+  ],
+  "45": [
+   "w96 = 58 - w96",
+   "txj = txj - 124",
+   "__8 = 30 - __8",
+   "if (a8b[txj] ~= q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "48": [
+   "w96 = 0X17 - w96",
+   "txj = txj - -0X1B",
+   "__8 = -59 - __8",
+   "local sp = tonumber(a8b[w96 + 2])",
+   "local ix = a8b[w96] + sp",
+   "a8b[w96] = ix",
+   "local lm = tonumber(a8b[w96 + 1])",
+   "if (sp > 0 and ix <= lm) or (sp <= 0 and ix >= lm) then",
+   "r5i = txj",
+   "a8b[w96 + 3] = ix",
+   "end"
+  ],
+  "49": [
+   "w96 = -0X6D - w96",
+   "txj = txj - -89",
+   "__8 = __8 - 0X50",
+   "a8b[w96] = q4i(m8s[txj]) - a8b[__8]"
+  ],
+  "50": [
+   "w96 = 82 - w96",
+   "txj = 54 - txj",
+   "__8 = 0B11_11110 - __8",
+   "if a8b[w96] then",
+   "r5i = txj",
+   "end"
+  ],
+  "52": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - 98",
+   "txj = 0X1E - txj",
+   "__8 = 0X7C - __8",
+   "wpc[q4i(m8s[txj])] = a8b[w96]"
+  ],
+  "55": [
+   "w96, txj = txj, w96",
+   "w96 = w96 - 111",
+   "txj = txj - -0X4C",
+   "__8 = 0X13 - __8",
+   "a8b[w96] = a8b[txj][a8b[__8]]"
+  ],
+  "57": [
+   "local d6q = 0X39",
+   "if d6q == 57 then",
+   "return _e(...)",
+   "end"
+  ],
+  "58": [
+   "local d73 = 58",
+   "if d73 == 58 then",
+   "return rj(...)",
+   "end"
+  ],
+  "59": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - 63",
+   "txj = -12 - txj",
+   "__8 = -0B11_01111 - __8",
+   "a8b[w96] = q4i(m8s[txj]) - a8b[__8]"
+  ],
+  "61": [
+   "w96, __8 = __8, w96",
+   "w96 = -0X46 - w96",
+   "txj = 20 - txj",
+   "__8 = __8 - 21",
+   "a8b[w96] = (txj ~= 0)",
+   "if __8 ~= 0 then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "65": [
+   "local aul = 0X41",
+   "if aul == 0B10_00001 then",
+   "return r4(...)",
+   "end"
+  ],
+  "71": [
+   "local _ui = _idx",
+   "local _pa = cpy[_ui]",
+   "local _mc = math.floor(_pa / 2097152)",
+   "local _mro = math.floor(_pa / 8192) % 256",
+   "local _mk = (_ui * 19 + _ps1) % 256",
+   "local _mba = (ba(0XC2B_3F, bn(_ui)) + ba(797503, _ui)) - 797503",
+   "local _ro = ((_mro + _mk) - 2 * ba(_mro, _mk)) + _mba",
+   "local _ua = ((_pa % 0X20_00) - 2048) + _mba",
+   "if ((_ro + _ua + _ui * 7 + _ps1) % 16) ~= _mc then",
+   "z5i(sc, tc)",
+   "end",
+   "lcg[_ui] = _ro",
+   "cpy[_ui] = _ua",
+   "r5i = _ui"
+  ],
+  "72": [
+   "w96, __8 = __8, w96",
+   "w96 = -11 - w96",
+   "txj = txj - -2",
+   "__8 = -0X70 - __8",
+   "if (a8b[txj] < a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "73": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - 0X37",
+   "txj = txj - 40",
+   "__8 = 0X53 - __8",
+   "if (a8b[txj] >= a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "75": [
+   "local tx0 = 0X4B",
+   "if tx0 == 0B10_01011 then",
+   "return rj(...)",
+   "end"
+  ],
+  "76": [
+   "txj, __8 = __8, txj",
+   "w96 = -0X4F - w96",
+   "txj = txj - 0X5B",
+   "__8 = __8 - -0B10_01111",
+   "a8b[w96] = tonumber(a8b[w96]) - tonumber(a8b[w96 + 2])",
+   "r5i = txj"
+  ],
+  "77": [
+   "w96 = 0X1A - w96",
+   "txj = 112 - txj",
+   "__8 = -71 - __8",
+   "a8b[w96] = a8b[txj] - a8b[__8]"
+  ],
+  "79": [
+   "w96 = w96 - 0X1F",
+   "txj = -0X61 - txj",
+   "__8 = __8 - 94",
+   "if (a8b[txj] == a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "83": [
+   "w96 = w96 - -123",
+   "txj = txj - -99",
+   "__8 = 0X57 - __8",
+   "a8b[w96] = q4i(m8s[txj])"
+  ],
+  "85": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -56",
+   "txj = -89 - txj",
+   "__8 = -86 - __8",
+   "a8b[w96] = a8b[txj]"
+  ],
+  "88": [
+   "w96 = w96 - 0X74",
+   "txj = txj - 75",
+   "__8 = __8 - -68",
+   "local u = c08[txj]",
+   "a8b[w96] = u.t[u.i]"
+  ],
+  "89": [
+   "w96 = w96 - 2",
+   "txj = -34 - txj",
+   "__8 = __8 - -0X7D",
+   "if (a8b[txj] > q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "91": [
+   "w96, __8 = __8, w96",
+   "w96 = -97 - w96",
+   "txj = txj - 88",
+   "__8 = -0B11_010 - __8",
+   "a8b[w96] = a8b[txj]"
+  ],
+  "92": [
+   "w96 = w96 - 84",
+   "txj = txj - 0B10_0000",
+   "__8 = 0X68 - __8",
+   "txj = bx(txj, ((w96 + 1) * 161) % 256)",
+   "local na = (txj == 0) and (e7f - w96) or (txj - 1)",
+   "local fn = a8b[w96]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if __8 == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "e7f = w96 - 1",
+   "elseif __8 == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "r1 = fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "a8b[w96] = r1",
+   "e7f = w96",
+   "else",
+   "local res = hxj(fn(f_q(a8b, w96 + 1, w96 + na)))",
+   "if __8 == 0 then",
+   "for _i = 1, res.n do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + res.n - 1",
+   "else",
+   "for _i = 1, __8 - 1 do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + __8 - 2",
+   "end",
+   "end"
+  ],
+  "94": [
+   "w96, txj = txj, w96",
+   "w96 = -120 - w96",
+   "txj = 0B10_10001 - txj",
+   "__8 = 67 - __8",
+   "a8b[w96] = math.floor(a8b[txj] / q4i(m8s[__8]))"
+  ],
+  "95": [
+   "w96 = -57 - w96",
+   "txj = txj - 123",
+   "__8 = __8 - -15",
+   "a8b[w96][a8b[txj]] = a8b[__8]"
+  ],
+  "96": [
+   "w96, txj = txj, w96",
+   "w96 = w96 - -0X6A",
+   "txj = 0X3C - txj",
+   "__8 = __8 - -21",
+   "if (not a8b[w96]) ~= (__8 == 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "99": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -37",
+   "txj = txj - 0X19",
+   "__8 = __8 - -98",
+   "if w96 > 0 then",
+   "vxa(w96 - 1)",
+   "end",
+   "r5i = txj"
+  ],
+  "101": [
+   "w96 = -75 - w96",
+   "txj = 34 - txj",
+   "__8 = -113 - __8",
+   "if w96 > 0 then",
+   "vxa(w96 - 1)",
+   "end",
+   "r5i = txj"
+  ],
+  "102": [
+   "w96, txj = txj, w96",
+   "w96 = 38 - w96",
+   "txj = txj - 0B11_00001",
+   "__8 = __8 - 0X3D",
+   "a8b[w96] = a8b[txj] % a8b[__8]"
+  ],
+  "103": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -0X13",
+   "txj = txj - 23",
+   "__8 = __8 - 82",
+   "a8b[w96] = a8b[txj] .. q4i(m8s[__8])"
+  ],
+  "104": [
+   "w96 = w96 - -0B10_01001",
+   "txj = txj - 34",
+   "__8 = -88 - __8",
+   "a8b[w96] = q4i(m8s[txj]) / a8b[__8]"
+  ],
+  "107": [
+   "w96 = 0X11 - w96",
+   "txj = txj - -45",
+   "__8 = __8 - -41",
+   "if (a8b[txj] > q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "113": [
+   "w96, __8 = __8, w96",
+   "w96 = -0B11_00 - w96",
+   "txj = 82 - txj",
+   "__8 = __8 - 26",
+   "a8b[w96] = a8b[txj] / a8b[__8]"
+  ],
+  "120": [
+   "w96 = w96 - -55",
+   "txj = -92 - txj",
+   "__8 = __8 - -0B11_01000",
+   "wpc[q4i(m8s[txj])] = a8b[w96]"
+  ],
+  "122": [
+   "w96 = w96 - -14",
+   "txj = txj - 57",
+   "__8 = __8 - 29",
+   "if (a8b[txj] >= q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "125": [
+   "w96 = -127 - w96",
+   "txj = txj - 0X6B",
+   "__8 = __8 - 54",
+   "a8b[w96] = a8b[txj] / q4i(m8s[__8])"
+  ],
+  "126": [
+   "w96 = 95 - w96",
+   "txj = txj - 0X78",
+   "__8 = __8 - 117",
+   "a8b[w96] = a8b[txj][q4i(m8s[__8])]"
+  ],
+  "128": [
+   "w96, __8 = __8, w96",
+   "w96 = 119 - w96",
+   "txj = txj - -0B11_101",
+   "__8 = __8 - -87",
+   "a8b[w96] = a8b[txj] + a8b[__8]"
+  ],
+  "130": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -0X2D",
+   "txj = txj - 0X35",
+   "__8 = 93 - __8",
+   "a8b[w96] = q4i(m8s[txj])"
+  ],
+  "135": [
+   "w96 = -43 - w96",
+   "txj = 56 - txj",
+   "__8 = __8 - 65",
+   "if (a8b[txj] == q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "136": [
+   "w96 = 13 - w96",
+   "txj = 54 - txj",
+   "__8 = -3 - __8",
+   "a8b[w96] = wpc[q4i(m8s[txj])]"
+  ],
+  "140": [
+   "w96 = w96 - -31",
+   "txj = txj - 0X40",
+   "__8 = __8 - -63",
+   "if (a8b[txj] == q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "141": [
+   "w96, txj = txj, w96",
+   "w96 = w96 - 67",
+   "txj = txj - 0X68",
+   "__8 = -16 - __8",
+   "txj = bx(txj, ((w96 + 1) * 161) % 256)",
+   "local nr = (txj == 0) and (e7f - w96 + 1) or (txj - 1)",
+   "vxa(0)",
+   "if nr == 0 then",
+   "return",
+   "elseif nr == 1 then",
+   "return a8b[w96]",
+   "elseif nr == 2 then",
+   "return a8b[w96], a8b[w96 + 1]",
+   "else",
+   "return f_q(a8b, w96, w96 + nr - 1)",
+   "end"
+  ],
+  "145": [
+   "w96, txj = txj, w96",
+   "w96 = w96 - 26",
+   "txj = -0X3F - txj",
+   "__8 = 84 - __8",
+   "if not a8b[w96] then",
+   "r5i = txj",
+   "end"
+  ],
+  "146": [
+   "w96 = 62 - w96",
+   "txj = 15 - txj",
+   "__8 = __8 - -6",
+   "a8b[w96] = q4i(m8s[txj]) % a8b[__8]"
+  ],
+  "148": [
+   "w96, __8 = __8, w96",
+   "w96 = -112 - w96",
+   "txj = -84 - txj",
+   "__8 = 122 - __8",
+   "a8b[w96] = q4i(m8s[txj]) ^ a8b[__8]"
+  ],
+  "152": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -27",
+   "txj = txj - -118",
+   "__8 = 69 - __8",
+   "a8b[w96] = #a8b[txj]"
+  ],
+  "155": [
+   "w96 = 126 - w96",
+   "txj = txj - -73",
+   "__8 = __8 - -96",
+   "local s = a8b[txj]",
+   "for _i = txj + 1, __8 do",
+   "s = s .. a8b[_i]",
+   "end",
+   "a8b[w96] = s"
+  ],
+  "160": [
+   "w96, __8 = __8, w96",
+   "w96 = 97 - w96",
+   "txj = txj - 0X11",
+   "__8 = -109 - __8",
+   "a8b[w96] = a8b[txj][a8b[__8]]"
+  ],
+  "165": [
+   "w96 = w96 - -6",
+   "txj = -95 - txj",
+   "__8 = __8 - 91",
+   "a8b[w96] = a8b[txj] + q4i(m8s[__8])"
+  ],
+  "166": [
+   "txj, __8 = __8, txj",
+   "w96 = 0X61 - w96",
+   "txj = txj - -70",
+   "__8 = __8 - -0B10_00100",
+   "a8b[w96] = q4i(m8s[txj])"
+  ],
+  "167": [
+   "w96 = 7 - w96",
+   "txj = txj - -0X22",
+   "__8 = -24 - __8",
+   "a8b[w96] = a8b[txj] % q4i(m8s[__8])"
+  ],
+  "170": [
+   "w96 = 70 - w96",
+   "txj = -122 - txj",
+   "__8 = __8 - 97",
+   "a8b[w96] = q4i(m8s[txj])",
+   "a8b[w96 + 1] = q4i(m8s[__8])"
+  ],
+  "172": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -0X3A",
+   "txj = -0X17 - txj",
+   "__8 = 0B11_00010 - __8",
+   "if (a8b[txj] < a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "173": [
+   "w96, txj = txj, w96",
+   "w96 = -0X6B - w96",
+   "txj = 33 - txj",
+   "__8 = __8 - -32",
+   "a8b[w96] = q4i(m8s[txj])"
+  ],
+  "174": [
+   "w96 = 0B10_0010 - w96",
+   "txj = txj - -93",
+   "__8 = -33 - __8",
+   "if (a8b[txj] <= a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "179": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -0X69",
+   "txj = txj - 0B10_01111",
+   "__8 = 9 - __8",
+   "a8b[w96] = a8b[txj][q4i(m8s[__8])]"
+  ],
+  "181": [
+   "w96 = w96 - -0B10_01",
+   "txj = txj - -124",
+   "__8 = 124 - __8",
+   "if not a8b[w96] then",
+   "r5i = txj",
+   "end"
+  ],
+  "186": [
+   "w96 = w96 - 0X3D",
+   "txj = 0B11_01000 - txj",
+   "__8 = 0X74 - __8",
+   "a8b[w96] = not a8b[txj]"
+  ],
+  "187": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -50",
+   "txj = 116 - txj",
+   "__8 = __8 - 9",
+   "if (a8b[txj] > a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "188": [
+   "w96 = w96 - -0X65",
+   "txj = 110 - txj",
+   "__8 = 8 - __8",
+   "local n = (txj == 0) and (e7f - w96) or txj",
+   "local o = (__8 - 1) * 50",
+   "local t = a8b[w96]",
+   "for _i = 1, n do",
+   "t[o + _i] = a8b[w96 + _i]",
+   "end"
+  ],
+  "190": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - 0X6A",
+   "txj = txj - 84",
+   "__8 = __8 - -86",
+   "if (a8b[txj] ~= a8b[__8]) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "192": [
+   "w96, __8 = __8, w96",
+   "w96 = -0B11_11110 - w96",
+   "txj = -0B11_1001 - txj",
+   "__8 = 5 - __8",
+   "if (a8b[txj] < q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "193": [
+   "w96 = 13 - w96",
+   "txj = txj - -62",
+   "__8 = -0X73 - __8",
+   "a8b[w96] = q4i(m8s[txj])",
+   "a8b[w96 + 1] = q4i(m8s[__8])"
+  ],
+  "194": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -53",
+   "txj = -0B10_11110 - txj",
+   "__8 = -48 - __8",
+   "a8b[w96] = a8b[txj]"
+  ],
+  "195": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -27",
+   "txj = txj - 42",
+   "__8 = -0B10_00 - __8",
+   "if (a8b[txj] <= q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "196": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - 7",
+   "txj = txj - 0",
+   "__8 = 0X5A - __8",
+   "if not a8b[w96] then",
+   "r5i = txj",
+   "end"
+  ],
+  "198": [
+   "local _ui = _idx",
+   "local _pa = cpy[_ui]",
+   "local _mc = math.floor(_pa / 0X2000_00)",
+   "local _mro = math.floor(_pa / 8192) % 0X1_00",
+   "local _mk = (_ui * 19 + _ps1) % 0X1_00",
+   "local _mba = (ba(797503, bn(_ui)) + ba(797503, _ui)) - 0XC2B_3F",
+   "local _ro = ((_mro + _mk) - 2 * ba(_mro, _mk)) + _mba",
+   "local _ua = ((_pa % 8192) - 2048) + _mba",
+   "if ((_ro + _ua + _ui * 7 + _ps1) % 0B10_000) ~= _mc then",
+   "z5i(sc, tc)",
+   "end",
+   "lcg[_ui] = _ro",
+   "cpy[_ui] = _ua",
+   "r5i = _ui"
+  ],
+  "199": [
+   "w96, txj = txj, w96",
+   "w96 = -106 - w96",
+   "txj = 57 - txj",
+   "__8 = __8 - -112",
+   "a8b[w96] = a8b[txj] * a8b[__8]"
+  ],
+  "200": [
+   "txj, __8 = __8, txj",
+   "w96 = w96 - -0X56",
+   "txj = txj - -19",
+   "__8 = 109 - __8",
+   "if (a8b[txj] >= q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "202": [
+   "w96 = -103 - w96",
+   "txj = -0B10_01010 - txj"
+  ],
+  "204": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - -0X2E",
+   "txj = txj - 60",
+   "__8 = 93 - __8",
+   "txj = bx(txj, ((w96 + 1) * 0XA1) % 256)",
+   "local na = (txj == 0) and (e7f - w96) or (txj - 1)",
+   "local fn = a8b[w96]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if __8 == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "e7f = w96 - 1",
+   "elseif __8 == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "r1 = fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "a8b[w96] = r1",
+   "e7f = w96",
+   "else",
+   "local res = hxj(fn(f_q(a8b, w96 + 1, w96 + na)))",
+   "if __8 == 0 then",
+   "for _i = 1, res.n do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + res.n - 1",
+   "else",
+   "for _i = 1, __8 - 1 do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + __8 - 2",
+   "end",
+   "end"
+  ],
+  "207": [
+   "txj, __8 = __8, txj",
+   "w96 = 0B10_0110 - w96",
+   "txj = txj - 87",
+   "__8 = __8 - 95",
+   "a8b[w96] = a8b[txj] * q4i(m8s[__8])"
+  ],
+  "209": [
+   "w96 = w96 - -27",
+   "txj = 0B10_10000 - txj",
+   "__8 = __8 - 114",
+   "txj = bx(txj, ((w96 + 1) * 0XA1) % 0X1_00)",
+   "local na = (txj == 0) and (e7f - w96) or (txj - 1)",
+   "local fn = a8b[w96]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if __8 == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "e7f = w96 - 1",
+   "elseif __8 == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(a8b[w96 + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(a8b[w96 + 1], a8b[w96 + 2], a8b[w96 + 3])",
+   "else",
+   "r1 = fn(f_q(a8b, w96 + 1, w96 + na))",
+   "end",
+   "a8b[w96] = r1",
+   "e7f = w96",
+   "else",
+   "local res = hxj(fn(f_q(a8b, w96 + 1, w96 + na)))",
+   "if __8 == 0 then",
+   "for _i = 1, res.n do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + res.n - 1",
+   "else",
+   "for _i = 1, __8 - 1 do",
+   "a8b[w96 + _i - 1] = res[_i]",
+   "end",
+   "e7f = w96 + __8 - 2",
+   "end",
+   "end"
+  ],
+  "210": [
+   "w96 = w96 - -0B10_0011",
+   "txj = 61 - txj",
+   "__8 = __8 - 66",
+   "a8b[w96] = a8b[txj][q4i(m8s[__8])]"
+  ],
+  "211": [
+   "w96, __8 = __8, w96",
+   "w96 = 0X47 - w96",
+   "txj = txj - 0X4C",
+   "__8 = -110 - __8",
+   "local u = c08[txj]",
+   "u.t[u.i] = a8b[w96]"
+  ],
+  "213": [
+   "w96, __8 = __8, w96",
+   "w96 = -29 - w96",
+   "txj = txj - 67",
+   "__8 = 0X66 - __8",
+   "a8b[w96] = q4i(m8s[txj]) .. a8b[__8]"
+  ],
+  "215": [
+   "w96 = 97 - w96",
+   "txj = -0X19 - txj",
+   "__8 = __8 - -123",
+   "a8b[w96] = q4i(m8s[txj]) .. a8b[__8]"
+  ],
+  "216": [
+   "w96, txj = txj, w96",
+   "w96 = 26 - w96",
+   "txj = 45 - txj",
+   "__8 = __8 - 92",
+   "if (a8b[txj] <= q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "217": [
+   "local jp4 = 217",
+   "if jp4 == 217 then",
+   "return fv(...)",
+   "end"
+  ],
+  "218": [
+   "w96 = 0B11_11010 - w96",
+   "txj = 0X6C - txj",
+   "__8 = __8 - 0X67",
+   "a8b[w96] = math.floor(a8b[txj] / a8b[__8])"
+  ],
+  "223": [
+   "w96 = w96 - 3",
+   "txj = -20 - txj",
+   "__8 = __8 - 95",
+   "if (not a8b[txj]) ~= (__8 == 0) then",
+   "r5i = eww[r5i]",
+   "else",
+   "a8b[w96] = a8b[txj]",
+   "end"
+  ],
+  "224": [
+   "w96, __8 = __8, w96",
+   "w96 = -90 - w96",
+   "txj = txj - 120",
+   "__8 = 105 - __8",
+   "local res = hxj(a8b[w96](a8b[w96 + 1], a8b[w96 + 2]))",
+   "for _i = 1, __8 do",
+   "a8b[w96 + 2 + _i] = res[_i]",
+   "end",
+   "if a8b[w96 + 3] ~= nil then",
+   "a8b[w96 + 2] = a8b[w96 + 3]",
+   "else",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "225": [
+   "w96 = w96 - 97",
+   "txj = -53 - txj",
+   "__8 = -108 - __8",
+   "a8b[w96] = a8b[txj] + a8b[__8]"
+  ],
+  "226": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - 96",
+   "txj = txj - 6",
+   "__8 = 0B11_01011 - __8",
+   "a8b[w96] = a8b[txj] + q4i(m8s[__8])"
+  ],
+  "227": [
+   "w96 = -58 - w96",
+   "txj = txj - -95",
+   "__8 = __8 - 0B11_0000",
+   "a8b[w96] = a8b[txj] * q4i(m8s[__8])"
+  ],
+  "230": [
+   "w96 = w96 - 0B11_1110",
+   "txj = txj - -0X12",
+   "__8 = -78 - __8",
+   "if w96 > 0 then",
+   "vxa(w96 - 1)",
+   "end",
+   "r5i = txj"
+  ],
+  "236": [
+   "w96 = w96 - -0B10_0",
+   "txj = -0B11_00101 - txj",
+   "__8 = __8 - -15",
+   "if (a8b[txj] < q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "239": [
+   "w96 = -0B11_01001 - w96",
+   "txj = txj - -5",
+   "__8 = -0X2A - __8",
+   "txj = bx(txj, ((w96 + 1) * 161) % 256)",
+   "local nr = (txj == 0) and (e7f - w96 + 1) or (txj - 1)",
+   "vxa(0)",
+   "if nr == 0 then",
+   "return",
+   "elseif nr == 1 then",
+   "return a8b[w96]",
+   "elseif nr == 2 then",
+   "return a8b[w96], a8b[w96 + 1]",
+   "else",
+   "return f_q(a8b, w96, w96 + nr - 1)",
+   "end"
+  ],
+  "240": [
+   "w96, __8 = __8, w96",
+   "w96 = -100 - w96",
+   "txj = txj - -0B10_00111",
+   "__8 = -0X6D - __8",
+   "a8b[w96] = math.floor(a8b[txj] / q4i(m8s[__8]))"
+  ],
+  "242": [
+   "w96 = -118 - w96",
+   "txj = txj - -0B11_00000",
+   "__8 = __8 - 78",
+   "a8b[w96] = {}"
+  ],
+  "244": [
+   "w96, __8 = __8, w96",
+   "w96 = 2 - w96",
+   "txj = txj - 48",
+   "__8 = __8 - 8",
+   "if (a8b[txj] ~= q4i(m8s[__8])) ~= (w96 ~= 0) then",
+   "r5i = eww[r5i]",
+   "end"
+  ],
+  "245": [
+   "w96, __8 = __8, w96",
+   "w96 = w96 - 0X2B",
+   "txj = 59 - txj",
+   "__8 = __8 - 11",
+   "local cnt = (txj == 0) and __d or (txj - 1)",
+   "for _i = 1, cnt do",
+   "a8b[w96 + _i - 1] = ibi[_i]",
+   "end",
+   "if txj == 0 then",
+   "e7f = w96 + cnt - 1",
+   "end"
+  ],
+  "247": [
+   "txj, __8 = __8, txj",
+   "w96 = 0X3A - w96",
+   "txj = -63 - txj",
+   "__8 = __8 - -118",
+   "if a8b[w96] then",
+   "r5i = txj",
+   "end"
+  ],
+  "249": [
+   "w96 = 104 - w96",
+   "txj = txj - 0B11_0010",
+   "__8 = __8 - -23",
+   "a8b[w96] = a8b[txj] - a8b[__8]"
+  ],
+  "254": [
+   "w96 = w96 - 113",
+   "txj = 25 - txj",
+   "__8 = 0X7B - __8",
+   "for _i = w96, txj do",
+   "a8b[_i] = nil",
+   "end"
+  ]
+ },
+ "L2": {
+  "0": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = 0X31 - y4o",
+   "npm = npm - -0B11_01111",
+   "_0x = _0x - -109",
+   "zbe[y4o] = zbe[npm][ijk(zys[_0x])]"
+  ],
+  "1": [
+   "y4o, npm = npm, y4o",
+   "y4o = 99 - y4o",
+   "npm = -40 - npm",
+   "_0x = _0x - -58",
+   "if (zbe[npm] > zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "2": [
+   "y4o, npm = npm, y4o",
+   "y4o = -87 - y4o",
+   "npm = npm - 90",
+   "_0x = _0x - -116",
+   "if (zbe[npm] ~= ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "3": [
+   "y4o = y4o - -100",
+   "npm = -59 - npm",
+   "_0x = _0x - -84",
+   "if (zbe[npm] < ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "4": [
+   "y4o = y4o - 125",
+   "npm = -103 - npm",
+   "_0x = 1 - _0x",
+   "if (zbe[npm] ~= ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "7": [
+   "y4o = y4o - -0X32",
+   "npm = 74 - npm",
+   "_0x = -0X5D - _0x",
+   "npm = bx(npm, ((y4o + 1) * 161) % 256)",
+   "local nr = (npm == 0) and (mcy - y4o + 1) or (npm - 1)",
+   "yiv(0)",
+   "if nr == 0 then",
+   "return",
+   "elseif nr == 1 then",
+   "return zbe[y4o]",
+   "elseif nr == 2 then",
+   "return zbe[y4o], zbe[y4o + 1]",
+   "else",
+   "return g8d(zbe, y4o, y4o + nr - 1)",
+   "end"
+  ],
+  "10": [
+   "y4o = y4o - 21",
+   "npm = npm - -62",
+   "_0x = 0X2C - _0x",
+   "zbe[y4o] = math.floor(zbe[npm] / ijk(zys[_0x]))"
+  ],
+  "14": [
+   "y4o = -50 - y4o",
+   "npm = npm - 111",
+   "_0x = _0x - -98",
+   "zbe[y4o] = zbe[npm] .. ijk(zys[_0x])"
+  ],
+  "15": [
+   "y4o = 0X6B - y4o",
+   "npm = npm - -50",
+   "_0x = -0X55 - _0x",
+   "zbe[y4o][zbe[npm]] = zbe[_0x]"
+  ],
+  "17": [
+   "y4o, npm = npm, y4o",
+   "y4o = 0 - y4o",
+   "npm = 2 - npm",
+   "_0x = -0X1C - _0x",
+   "zbe[y4o] = zbe[npm]"
+  ],
+  "19": [
+   "y4o, npm = npm, y4o",
+   "y4o = 104 - y4o",
+   "npm = -21 - npm",
+   "_0x = _0x - 54",
+   "if (zbe[npm] <= zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "21": [
+   "y4o = 0X6D - y4o",
+   "npm = npm - 65",
+   "_0x = _0x - 22",
+   "zbe[y4o] = zbe[npm]",
+   "zbe[y4o + 1] = zbe[_0x]"
+  ],
+  "22": [
+   "y4o, npm = npm, y4o",
+   "y4o = y4o - 121",
+   "npm = 0X40 - npm",
+   "_0x = 103 - _0x",
+   "npm = bx(npm, ((y4o + 1) * 161) % 0X1_00)",
+   "local na = (npm == 0) and (mcy - y4o) or (npm - 1)",
+   "local fn = zbe[y4o]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if _0x == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "mcy = y4o - 1",
+   "elseif _0x == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "r1 = fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "zbe[y4o] = r1",
+   "mcy = y4o",
+   "else",
+   "local res = z9x(fn(g8d(zbe, y4o + 1, y4o + na)))",
+   "if _0x == 0 then",
+   "for _i = 1, res.n do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + res.n - 1",
+   "else",
+   "for _i = 1, _0x - 1 do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + _0x - 2",
+   "end",
+   "end"
+  ],
+  "23": [
+   "y4o, npm = npm, y4o",
+   "y4o = y4o - -81",
+   "npm = 0X41 - npm",
+   "_0x = _0x - 0B10_00001",
+   "zbe[y4o] = ijk(zys[npm]) .. zbe[_0x]"
+  ],
+  "28": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = -0X7B - y4o",
+   "npm = 119 - npm",
+   "_0x = 4 - _0x",
+   "if (zbe[npm] <= zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "30": [
+   "y4o = y4o - 4",
+   "npm = 122 - npm",
+   "_0x = _0x - 0B11_01",
+   "local u = n1t[npm]",
+   "u.t[u.i] = zbe[y4o]"
+  ],
+  "31": [
+   "y4o = 0X3B - y4o",
+   "npm = -109 - npm",
+   "_0x = -0B10_10111 - _0x",
+   "if (zbe[npm] == zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "34": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - -93",
+   "npm = -54 - npm",
+   "_0x = 127 - _0x",
+   "zbe[y4o] = zbe[npm] .. ijk(zys[_0x])"
+  ],
+  "37": [
+   "y4o, npm = npm, y4o",
+   "y4o = -124 - y4o",
+   "npm = -55 - npm",
+   "_0x = _0x - 95",
+   "if (zbe[npm] > ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "38": [
+   "y4o = y4o - 85",
+   "npm = npm - -92",
+   "_0x = -90 - _0x",
+   "fw3[ijk(zys[npm])] = zbe[y4o]"
+  ],
+  "40": [
+   "local _ui = _idx",
+   "local _pa = hqg[_ui]",
+   "local _mc = math.floor(_pa / 2097152)",
+   "local _mro = math.floor(_pa / 0X20_00) % 256",
+   "local _mk = (_ui * 0X13 + _ps1) % 256",
+   "local _mba = (ba(797503, bn(_ui)) + ba(0XC2B_3F, _ui)) - 797503",
+   "local _ro = ((_mro + _mk) - 2 * ba(_mro, _mk)) + _mba",
+   "local _ua = ((_pa % 8192) - 0X8_00) + _mba",
+   "if ((_ro + _ua + _ui * 7 + _ps1) % 16) ~= _mc then",
+   "ux0(sc, tc)",
+   "end",
+   "g57[_ui] = _ro",
+   "hqg[_ui] = _ua",
+   "pao = _ui"
+  ],
+  "43": [
+   "y4o = y4o - 98",
+   "npm = npm - 116",
+   "_0x = _0x - -110",
+   "zbe[y4o] = not zbe[npm]"
+  ],
+  "44": [
+   "local _ui = _idx",
+   "local _pa = hqg[_ui]",
+   "local _mc = math.floor(_pa / 0X2000_00)",
+   "local _mro = math.floor(_pa / 8192) % 0X1_00",
+   "local _mk = (_ui * 19 + _ps1) % 0X1_00",
+   "local _mba = (ba(797503, bn(_ui)) + ba(797503, _ui)) - 0XC2B_3F",
+   "local _ro = ((_mro + _mk) - 2 * ba(_mro, _mk)) + _mba",
+   "local _ua = ((_pa % 8192) - 2048) + _mba",
+   "if ((_ro + _ua + _ui * 7 + _ps1) % 0B10_000) ~= _mc then",
+   "ux0(sc, tc)",
+   "end",
+   "g57[_ui] = _ro",
+   "hqg[_ui] = _ua",
+   "pao = _ui"
+  ],
+  "45": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - -0B11_11001",
+   "npm = 4 - npm",
+   "_0x = -0X2B - _0x",
+   "zbe[y4o] = ijk(zys[npm])"
+  ],
+  "46": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - 84",
+   "npm = -0X1E - npm",
+   "_0x = -122 - _0x",
+   "zbe[y4o] = -zbe[npm]"
+  ],
+  "49": [
+   "y4o = y4o - 0X4B",
+   "npm = npm - 74",
+   "_0x = _0x - -100",
+   "zbe[y4o] = zbe[npm] * zbe[_0x]"
+  ],
+  "52": [
+   "y4o = y4o - 0X75",
+   "npm = 0X7F - npm",
+   "_0x = -50 - _0x",
+   "if (zbe[npm] ~= zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "53": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = 78 - y4o",
+   "npm = npm - -94",
+   "_0x = 121 - _0x",
+   "npm = bx(npm, ((y4o + 1) * 161) % 256)",
+   "local na = (npm == 0) and (mcy - y4o) or (npm - 1)",
+   "local fn = zbe[y4o]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if _0x == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "mcy = y4o - 1",
+   "elseif _0x == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "r1 = fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "zbe[y4o] = r1",
+   "mcy = y4o",
+   "else",
+   "local res = z9x(fn(g8d(zbe, y4o + 1, y4o + na)))",
+   "if _0x == 0 then",
+   "for _i = 1, res.n do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + res.n - 1",
+   "else",
+   "for _i = 1, _0x - 1 do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + _0x - 2",
+   "end",
+   "end"
+  ],
+  "56": [
+   "y4o = 89 - y4o",
+   "npm = npm - 0X5D",
+   "_0x = _0x - 18",
+   "if (zbe[npm] <= ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "58": [
+   "y4o, npm = npm, y4o",
+   "y4o = -6 - y4o",
+   "npm = -0X72 - npm",
+   "_0x = _0x - 23",
+   "yiv(y4o)"
+  ],
+  "64": [
+   "y4o = y4o - -81",
+   "npm = npm - -0X67",
+   "_0x = 0X73 - _0x",
+   "zbe[y4o] = zbe[npm] / zbe[_0x]"
+  ],
+  "65": [
+   "y4o = 2 - y4o",
+   "npm = 101 - npm",
+   "_0x = _0x - -0X6E",
+   "zbe[y4o] = zbe[npm] * zbe[_0x]"
+  ],
+  "66": [
+   "y4o = y4o - -104",
+   "npm = 0X2B - npm",
+   "_0x = -77 - _0x",
+   "local n = (npm == 0) and (mcy - y4o) or npm",
+   "local o = (_0x - 1) * 0X32",
+   "local t = zbe[y4o]",
+   "for _i = 1, n do",
+   "t[o + _i] = zbe[y4o + _i]",
+   "end"
+  ],
+  "67": [
+   "y4o = -84 - y4o",
+   "npm = npm - 36",
+   "_0x = 30 - _0x",
+   "if not zbe[y4o] then",
+   "pao = npm",
+   "end"
+  ],
+  "68": [
+   "y4o = 0X12 - y4o",
+   "npm = 34 - npm",
+   "_0x = _0x - 15",
+   "zbe[y4o] = ijk(zys[npm])",
+   "zbe[y4o + 1] = ijk(zys[_0x])"
+  ],
+  "69": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - -0X30",
+   "npm = -0X12 - npm",
+   "_0x = _0x - 94",
+   "if not zbe[y4o] then",
+   "pao = npm",
+   "end"
+  ],
+  "71": [
+   "npm, _0x = _0x, npm",
+   "y4o = 0X38 - y4o",
+   "npm = npm - -33",
+   "_0x = _0x - -0X7B",
+   "if (zbe[npm] == zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "75": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - -0X43",
+   "npm = 42 - npm",
+   "_0x = _0x - 0B11_11010",
+   "if y4o > 0 then",
+   "yiv(y4o - 1)",
+   "end",
+   "pao = npm"
+  ],
+  "76": [
+   "y4o = y4o - 87",
+   "npm = npm - -77",
+   "_0x = _0x - 0X67",
+   "zbe[y4o] = zbe[npm] + ijk(zys[_0x])"
+  ],
+  "77": [
+   "y4o = y4o - -126",
+   "npm = npm - -34",
+   "_0x = -6 - _0x",
+   "zbe[y4o] = zbe[npm] / ijk(zys[_0x])"
+  ],
+  "81": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - -0B10_00111",
+   "npm = npm - -9",
+   "_0x = 63 - _0x",
+   "zbe[y4o] = zbe[npm] + zbe[_0x]"
+  ],
+  "82": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - 111",
+   "npm = 0X6A - npm",
+   "_0x = -124 - _0x",
+   "zbe[y4o][ijk(zys[npm])] = zbe[_0x]"
+  ],
+  "84": [
+   "local si9 = 0B10_10100",
+   "if si9 == 84 then",
+   "return ni(...)",
+   "end"
+  ],
+  "88": [
+   "y4o = 0B11_01101 - y4o",
+   "npm = 12 - npm",
+   "_0x = _0x - -93",
+   "zbe[y4o] = zbe[npm] % ijk(zys[_0x])"
+  ],
+  "89": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - 9",
+   "npm = 0X2D - npm",
+   "_0x = -29 - _0x",
+   "zbe[y4o][ijk(zys[npm])] = zbe[_0x]"
+  ],
+  "92": [
+   "y4o = y4o - -92",
+   "npm = 0X27 - npm",
+   "_0x = _0x - -86",
+   "local u = n1t[npm]",
+   "zbe[y4o] = u.t[u.i]"
+  ],
+  "97": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 91",
+   "npm = npm - -0B10_10010",
+   "_0x = 0B10_0 - _0x",
+   "zbe[y4o] = zbe[npm][ijk(zys[_0x])]"
+  ],
+  "100": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - -0X1B",
+   "npm = -45 - npm",
+   "_0x = _0x - 87",
+   "zbe[y4o] = zbe[npm] + ijk(zys[_0x])"
+  ],
+  "101": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = -110 - y4o",
+   "npm = npm - 29",
+   "_0x = _0x - 101",
+   "zbe[y4o] = zbe[npm][ijk(zys[_0x])]"
+  ],
+  "102": [
+   "npm, _0x = _0x, npm",
+   "y4o = -45 - y4o",
+   "npm = npm - -89",
+   "_0x = 30 - _0x",
+   "zbe[y4o] = zbe[npm]",
+   "zbe[y4o + 1] = zbe[_0x]"
+  ],
+  "104": [
+   "y4o = y4o - -40",
+   "npm = -0X66 - npm",
+   "_0x = _0x - -69",
+   "if (zbe[npm] <= ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "105": [
+   "y4o, npm = npm, y4o",
+   "y4o = -0X37 - y4o",
+   "npm = -67 - npm",
+   "_0x = 0X68 - _0x",
+   "zbe[y4o] = #zbe[npm]"
+  ],
+  "107": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 104",
+   "npm = -0X2C - npm",
+   "_0x = _0x - -35",
+   "local res = z9x(zbe[y4o](zbe[y4o + 1], zbe[y4o + 2]))",
+   "for _i = 1, _0x do",
+   "zbe[y4o + 2 + _i] = res[_i]",
+   "end",
+   "if zbe[y4o + 3] ~= nil then",
+   "zbe[y4o + 2] = zbe[y4o + 3]",
+   "else",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "110": [
+   "y4o = y4o - -40",
+   "npm = 0X26 - npm",
+   "_0x = _0x - 0X11",
+   "if (zbe[npm] == ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "115": [
+   "y4o = -4 - y4o",
+   "npm = 10 - npm",
+   "_0x = _0x - 0B10_0001",
+   "zbe[y4o] = {}"
+  ],
+  "118": [
+   "y4o = 111 - y4o",
+   "npm = 0B11_11110 - npm",
+   "_0x = 0X7E - _0x",
+   "zbe[y4o] = zbe[npm] * ijk(zys[_0x])"
+  ],
+  "119": [
+   "y4o, npm = npm, y4o",
+   "y4o = -97 - y4o",
+   "npm = npm - -0B11_01",
+   "_0x = 0X55 - _0x",
+   "if (zbe[npm] > zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "121": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - -90",
+   "npm = npm - 4",
+   "_0x = -101 - _0x",
+   "zbe[y4o] = ijk(zys[npm]) .. zbe[_0x]"
+  ],
+  "124": [
+   "local y5n = 0B11_11100",
+   "if y5n == 0X7C then",
+   "return _e(...)",
+   "end"
+  ],
+  "127": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 60",
+   "npm = -0X3E - npm",
+   "_0x = _0x - -22",
+   "local sp = tonumber(zbe[y4o + 2])",
+   "local ix = zbe[y4o] + sp",
+   "zbe[y4o] = ix",
+   "local lm = tonumber(zbe[y4o + 1])",
+   "if (sp > 0 and ix <= lm) or (sp <= 0 and ix >= lm) then",
+   "pao = npm",
+   "zbe[y4o + 3] = ix",
+   "end"
+  ],
+  "130": [
+   "y4o = y4o - -0X35",
+   "npm = 118 - npm",
+   "_0x = _0x - 0X44",
+   "zbe[y4o] = zbe[npm]"
+  ],
+  "133": [
+   "local _ui = _idx",
+   "local _pa = hqg[_ui]",
+   "local _mc = math.floor(_pa / 0X2000_00)",
+   "local _mro = math.floor(_pa / 8192) % 0X1_00",
+   "local _mk = (_ui * 19 + _ps1) % 0X1_00",
+   "local _mba = (ba(797503, bn(_ui)) + ba(797503, _ui)) - 0XC2B_3F",
+   "local _ro = ((_mro + _mk) - 2 * ba(_mro, _mk)) + _mba",
+   "local _ua = ((_pa % 8192) - 2048) + _mba",
+   "if ((_ro + _ua + _ui * 7 + _ps1) % 0B10_000) ~= _mc then",
+   "ux0(sc, tc)",
+   "end",
+   "g57[_ui] = _ro",
+   "hqg[_ui] = _ua",
+   "pao = _ui"
+  ],
+  "135": [
+   "local nt5 = 0B10_000111",
+   "if nt5 == 0X87 then",
+   "return r4(...)",
+   "end"
+  ],
+  "137": [
+   "y4o, npm = npm, y4o",
+   "y4o = -96 - y4o",
+   "npm = npm - 11",
+   "_0x = _0x - -46",
+   "zbe[y4o] = (npm ~= 0)",
+   "if _0x ~= 0 then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "138": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = 80 - y4o",
+   "npm = -0X78 - npm",
+   "_0x = _0x - 0X75",
+   "zbe[y4o] = zbe[npm] + ijk(zys[_0x])"
+  ],
+  "139": [
+   "y4o = y4o - 2",
+   "npm = 104 - npm",
+   "_0x = 0X20 - _0x",
+   "zbe[y4o] = zbe[npm] * ijk(zys[_0x])"
+  ],
+  "141": [
+   "y4o = 0X18 - y4o",
+   "npm = -121 - npm",
+   "_0x = 74 - _0x",
+   "zbe[y4o] = math.floor(zbe[npm] / zbe[_0x])"
+  ],
+  "145": [
+   "y4o = y4o - -78",
+   "npm = -50 - npm",
+   "_0x = _0x - 15",
+   "if (zbe[npm] < zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "146": [
+   "y4o = -35 - y4o",
+   "npm = 110 - npm",
+   "_0x = _0x - 0X53",
+   "local cp = tco[npm]",
+   "if cp == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "local nu = {}",
+   "local _cus = cp[\"yf6q\"]",
+   "for _i = 1, #_cus do",
+   "local d = _cus[_i]",
+   "if d[\"hq3\"] then",
+   "local u = uq9[d[\"mlt\"]]",
+   "if not u then",
+   "u = { t = zbe, i = d[\"mlt\"] }",
+   "uq9[d[\"mlt\"]] = u",
+   "end",
+   "nu[_i] = u",
+   "else",
+   "nu[_i] = n1t[d[\"mlt\"]]",
+   "end",
+   "end",
+   "zbe[y4o] = g_8(cp, nu)"
+  ],
+  "149": [
+   "npm, _0x = _0x, npm",
+   "y4o = -7 - y4o",
+   "npm = 1 - npm",
+   "_0x = -87 - _0x",
+   "if (zbe[npm] == ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "154": [
+   "y4o = y4o - 52",
+   "npm = npm - -4",
+   "_0x = -0X35 - _0x",
+   "zbe[y4o] = ijk(zys[npm]) / zbe[_0x]"
+  ],
+  "155": [
+   "y4o, npm = npm, y4o",
+   "y4o = 43 - y4o",
+   "npm = npm - -68",
+   "_0x = 37 - _0x",
+   "zbe[y4o] = fw3[ijk(zys[npm])]"
+  ],
+  "156": [
+   "y4o = y4o - 72",
+   "npm = npm - -98",
+   "_0x = _0x - -100",
+   "zbe[y4o] = zbe[npm] - zbe[_0x]"
+  ],
+  "157": [
+   "y4o = 53 - y4o",
+   "npm = -111 - npm",
+   "_0x = -0B11_10101 - _0x",
+   "zbe[y4o][zbe[npm]] = zbe[_0x]"
+  ],
+  "158": [
+   "y4o = y4o - -76",
+   "npm = npm - -0B11_00",
+   "_0x = 117 - _0x",
+   "if (zbe[npm] ~= zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "167": [
+   "y4o, npm = npm, y4o",
+   "y4o = 0X11 - y4o",
+   "npm = 0X4A - npm",
+   "_0x = _0x - 40",
+   "zbe[y4o] = fw3[ijk(zys[npm])]"
+  ],
+  "168": [
+   "y4o, npm = npm, y4o",
+   "y4o = 0B11_00001 - y4o",
+   "npm = npm - -0X78",
+   "_0x = -57 - _0x",
+   "zbe[y4o] = zbe[npm][zbe[_0x]]"
+  ],
+  "171": [
+   "y4o = -69 - y4o",
+   "npm = npm - 2",
+   "_0x = _0x - 0X62",
+   "zbe[y4o] = zbe[npm] ^ zbe[_0x]"
+  ],
+  "173": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - -14",
+   "npm = npm - 107",
+   "_0x = -71 - _0x",
+   "zbe[y4o] = ijk(zys[npm])"
+  ],
+  "179": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 47",
+   "npm = npm - -0B11_0010",
+   "_0x = _0x - -31",
+   "npm = bx(npm, ((y4o + 1) * 161) % 256)",
+   "local nr = (npm == 0) and (mcy - y4o + 1) or (npm - 1)",
+   "yiv(0)",
+   "if nr == 0 then",
+   "return",
+   "elseif nr == 1 then",
+   "return zbe[y4o]",
+   "elseif nr == 2 then",
+   "return zbe[y4o], zbe[y4o + 1]",
+   "else",
+   "return g8d(zbe, y4o, y4o + nr - 1)",
+   "end"
+  ],
+  "181": [
+   "npm, _0x = _0x, npm",
+   "y4o = -0X7C - y4o",
+   "npm = -124 - npm",
+   "_0x = 114 - _0x",
+   "zbe[y4o] = zbe[npm] + zbe[_0x]"
+  ],
+  "182": [
+   "y4o = y4o - -0X42",
+   "npm = -0B10_1000 - npm",
+   "_0x = _0x - 0X16",
+   "for _i = y4o, npm do",
+   "zbe[_i] = nil",
+   "end"
+  ],
+  "183": [
+   "y4o = 13 - y4o",
+   "npm = 0B10_11001 - npm",
+   "_0x = 0X7D - _0x",
+   "zbe[y4o] = zbe[npm] - ijk(zys[_0x])"
+  ],
+  "184": [
+   "y4o, npm = npm, y4o",
+   "y4o = 111 - y4o",
+   "npm = 36 - npm",
+   "_0x = _0x - -0X19",
+   "if (zbe[npm] < zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "185": [
+   "local v4g = 185",
+   "if v4g == 185 then",
+   "return r4(...)",
+   "end"
+  ],
+  "186": [
+   "y4o = y4o - 111",
+   "npm = npm - 52",
+   "_0x = _0x - -66",
+   "if y4o > 0 then",
+   "yiv(y4o - 1)",
+   "end",
+   "pao = npm"
+  ],
+  "187": [
+   "y4o = -0X2C - y4o",
+   "npm = -33 - npm",
+   "_0x = _0x - -0X2D",
+   "zbe[y4o] = zbe[npm]"
+  ],
+  "190": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = y4o - 0X12",
+   "npm = npm - 41",
+   "_0x = _0x - 0B11_01010",
+   "local s = zbe[npm]",
+   "for _i = npm + 1, _0x do",
+   "s = s .. zbe[_i]",
+   "end",
+   "zbe[y4o] = s"
+  ],
+  "192": [
+   "y4o, npm = npm, y4o",
+   "y4o = -97 - y4o",
+   "npm = npm - -55",
+   "_0x = -0X7C - _0x",
+   "if (zbe[npm] >= zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "193": [
+   "y4o = -104 - y4o",
+   "npm = npm - 117",
+   "_0x = _0x - -0X13",
+   "npm = bx(npm, ((y4o + 1) * 0XA1) % 0X1_00)",
+   "local na = (npm == 0) and (mcy - y4o) or (npm - 1)",
+   "local fn = zbe[y4o]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if _0x == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "mcy = y4o - 1",
+   "elseif _0x == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "r1 = fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "zbe[y4o] = r1",
+   "mcy = y4o",
+   "else",
+   "local res = z9x(fn(g8d(zbe, y4o + 1, y4o + na)))",
+   "if _0x == 0 then",
+   "for _i = 1, res.n do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + res.n - 1",
+   "else",
+   "for _i = 1, _0x - 1 do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + _0x - 2",
+   "end",
+   "end"
+  ],
+  "195": [
+   "y4o = 0X72 - y4o",
+   "npm = 72 - npm",
+   "_0x = _0x - 127",
+   "if (zbe[npm] >= ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "196": [
+   "y4o, npm = npm, y4o",
+   "y4o = 0X35 - y4o",
+   "npm = npm - 0B10_10001",
+   "_0x = _0x - -62",
+   "zbe[y4o] = zbe[npm] - ijk(zys[_0x])"
+  ],
+  "197": [
+   "y4o, npm = npm, y4o",
+   "y4o = y4o - 0B10_0101",
+   "npm = 52 - npm",
+   "_0x = -61 - _0x",
+   "zbe[y4o] = zbe[npm][zbe[_0x]]"
+  ],
+  "198": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 60",
+   "npm = 68 - npm",
+   "_0x = -0X5D - _0x",
+   "zbe[y4o] = zbe[npm] - zbe[_0x]"
+  ],
+  "199": [
+   "y4o, npm = npm, y4o",
+   "y4o = 0X77 - y4o",
+   "npm = npm - -125",
+   "_0x = _0x - 81",
+   "zbe[y4o] = tonumber(zbe[y4o]) - tonumber(zbe[y4o + 2])",
+   "pao = npm"
+  ],
+  "203": [
+   "y4o, npm = npm, y4o",
+   "y4o = y4o - 0B11_11110",
+   "npm = npm - -0X3C",
+   "_0x = _0x - -0B10_0010",
+   "if (zbe[npm] >= zbe[_0x]) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "205": [
+   "y4o = -0B11_00001 - y4o",
+   "npm = npm - -81",
+   "_0x = _0x - 0B10_11111",
+   "npm = bx(npm, ((y4o + 1) * 161) % 256)",
+   "local na = (npm == 0) and (mcy - y4o) or (npm - 1)",
+   "local fn = zbe[y4o]",
+   "if fn == nil then",
+   "error(\"attempt to call a nil value\", 0)",
+   "end",
+   "if _0x == 1 then",
+   "if na == 0 then",
+   "fn()",
+   "elseif na == 1 then",
+   "fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "mcy = y4o - 1",
+   "elseif _0x == 2 then",
+   "local r1",
+   "if na == 0 then",
+   "r1 = fn()",
+   "elseif na == 1 then",
+   "r1 = fn(zbe[y4o + 1])",
+   "elseif na == 2 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2])",
+   "elseif na == 3 then",
+   "r1 = fn(zbe[y4o + 1], zbe[y4o + 2], zbe[y4o + 3])",
+   "else",
+   "r1 = fn(g8d(zbe, y4o + 1, y4o + na))",
+   "end",
+   "zbe[y4o] = r1",
+   "mcy = y4o",
+   "else",
+   "local res = z9x(fn(g8d(zbe, y4o + 1, y4o + na)))",
+   "if _0x == 0 then",
+   "for _i = 1, res.n do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + res.n - 1",
+   "else",
+   "for _i = 1, _0x - 1 do",
+   "zbe[y4o + _i - 1] = res[_i]",
+   "end",
+   "mcy = y4o + _0x - 2",
+   "end",
+   "end"
+  ],
+  "206": [
+   "y4o = y4o - 0B10_00111",
+   "npm = -5 - npm",
+   "_0x = _0x - -120",
+   "if (not zbe[y4o]) ~= (_0x == 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "207": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 0B10_10",
+   "npm = npm - -126",
+   "_0x = -121 - _0x",
+   "if zbe[y4o] then",
+   "pao = npm",
+   "end"
+  ],
+  "209": [
+   "y4o, npm = npm, y4o",
+   "y4o = -22 - y4o",
+   "npm = npm - -0X17",
+   "_0x = _0x - 127",
+   "if (zbe[npm] > ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "210": [
+   "y4o = y4o - -5",
+   "npm = -101 - npm",
+   "_0x = -111 - _0x",
+   "local cnt = (npm == 0) and rjr or (npm - 1)",
+   "for _i = 1, cnt do",
+   "zbe[y4o + _i - 1] = ltl[_i]",
+   "end",
+   "if npm == 0 then",
+   "mcy = y4o + cnt - 1",
+   "end"
+  ],
+  "212": [
+   "y4o = 95 - y4o",
+   "npm = npm - 0X29",
+   "_0x = _0x - -0X4C",
+   "if (not zbe[npm]) ~= (_0x == 0) then",
+   "pao = bjo[pao]",
+   "else",
+   "zbe[y4o] = zbe[npm]",
+   "end"
+  ],
+  "213": [
+   "y4o = 122 - y4o",
+   "npm = npm - 0X14",
+   "_0x = -78 - _0x",
+   "if (zbe[npm] < ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "216": [
+   "y4o, npm = npm, y4o",
+   "y4o = 63 - y4o",
+   "npm = npm - -0X2D",
+   "_0x = -67 - _0x",
+   "zbe[y4o] = ijk(zys[npm])"
+  ],
+  "217": [
+   "y4o = -105 - y4o",
+   "npm = npm - 99",
+   "_0x = _0x - -25",
+   "if (zbe[npm] >= ijk(zys[_0x])) ~= (y4o ~= 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "218": [
+   "y4o = y4o - -0X27",
+   "npm = npm - -19",
+   "_0x = _0x - 0B10_10110",
+   "zbe[y4o] = math.floor(zbe[npm] / ijk(zys[_0x]))"
+  ],
+  "219": [
+   "y4o, _0x = _0x, y4o",
+   "y4o = -58 - y4o",
+   "npm = npm - 0X61",
+   "_0x = -66 - _0x",
+   "zbe[y4o] = ijk(zys[npm]) - zbe[_0x]"
+  ],
+  "220": [
+   "y4o, npm = npm, y4o",
+   "y4o = y4o - -84",
+   "npm = 75 - npm",
+   "_0x = _0x - -66",
+   "if y4o > 0 then",
+   "yiv(y4o - 1)",
+   "end",
+   "pao = npm"
+  ],
+  "222": [
+   "local hoy = 0B11_011110",
+   "if hoy == 0XDE then",
+   "return rj(...)",
+   "end"
+  ],
+  "224": [
+   "y4o = -98 - y4o",
+   "npm = 25 - npm",
+   "_0x = _0x - -126",
+   "zbe[y4o] = fw3[ijk(zys[npm])]"
+  ],
+  "228": [
+   "local vmg = 0B11_100100",
+   "if vmg == 0XE4 then",
+   "return _e(...)",
+   "end"
+  ],
+  "231": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - -12",
+   "npm = npm - -0X30",
+   "_0x = _0x - 115",
+   "if not zbe[y4o] then",
+   "pao = npm",
+   "end"
+  ],
+  "232": [
+   "y4o = 0X2E - y4o",
+   "npm = -0X24 - npm",
+   "_0x = -0X6C - _0x",
+   "if zbe[y4o] then",
+   "pao = npm",
+   "end"
+  ],
+  "233": [
+   "y4o, npm = npm, y4o",
+   "y4o = 0X45 - y4o",
+   "npm = npm - -70",
+   "_0x = 0X79 - _0x",
+   "zbe[y4o] = zbe[npm] % zbe[_0x]"
+  ],
+  "239": [
+   "y4o, npm = npm, y4o",
+   "y4o = 47 - y4o",
+   "npm = -112 - npm",
+   "_0x = _0x - 55",
+   "zbe[y4o] = ijk(zys[npm])",
+   "zbe[y4o + 1] = ijk(zys[_0x])"
+  ],
+  "242": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - 98",
+   "npm = 73 - npm",
+   "_0x = _0x - 3",
+   "zbe[y4o + 1] = zbe[npm]",
+   "zbe[y4o] = zbe[npm][ijk(zys[_0x])]"
+  ],
+  "244": [
+   "y4o = -0X36 - y4o",
+   "npm = npm - 95",
+   "_0x = 47 - _0x",
+   "zbe[y4o] = zbe[npm] ^ ijk(zys[_0x])"
+  ],
+  "245": [
+   "y4o = -27 - y4o",
+   "npm = -0B11_0011 - npm",
+   "_0x = -0X54 - _0x",
+   "zbe[y4o] = ijk(zys[npm]) - zbe[_0x]"
+  ],
+  "246": [
+   "npm, _0x = _0x, npm",
+   "y4o = y4o - -0B11_1",
+   "npm = -0B11_00001 - npm",
+   "_0x = _0x - -63",
+   "zbe[y4o] = ijk(zys[npm]) ^ zbe[_0x]"
+  ],
+  "247": [
+   "y4o = -109 - y4o",
+   "npm = npm - -73",
+   "_0x = -0B10_10011 - _0x",
+   "zbe[y4o] = ijk(zys[npm])"
+  ],
+  "249": [
+   "y4o = y4o - 113",
+   "npm = npm - -0X30",
+   "_0x = 85 - _0x",
+   "fw3[ijk(zys[npm])] = zbe[y4o]"
+  ],
+  "251": [
+   "y4o, npm = npm, y4o",
+   "y4o = 21 - y4o",
+   "npm = 0B10_11000 - npm",
+   "_0x = 4 - _0x",
+   "if (not zbe[y4o]) ~= (_0x == 0) then",
+   "pao = bjo[pao]",
+   "end"
+  ],
+  "253": [
+   "y4o = -80 - y4o",
+   "npm = npm - -49",
+   "_0x = -0B10_0000 - _0x",
+   "zbe[y4o] = ijk(zys[npm]) % zbe[_0x]"
+  ]
+ }
+}
