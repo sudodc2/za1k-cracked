@@ -18,3 +18,11 @@ folders are in order — that's the entire process:
 `NOTES.txt` — one liner per stage
 
 better luck next time @za1k
+
+## the "creator"
+
+<img src="https://cdn.discordapp.com/avatars/1432986535288111136/c695cd377547eaec08df56e3d7d813f3.png?size=256" width="96" align="left">
+
+**za1k** — discord id `1432986535288111136`
+
+made an 814KB vault for a print statement. the vault's open now.
