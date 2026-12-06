@@ -48,3 +48,14 @@ envOk has to come back true or it burns the run.
 ## verdict
 
 all of it mapped, all of it beaten. the env battery is the only piece that fights back in a sim and it fights clean, pure semantics, no tricks you can't answer.
+
+
+## the final boss: a dead-man switch
+
+his env battery's deepest check demands debug.info(0,"f") return one of the
+VM's own internal closures — compared against a closure created AFTER the
+query runs. unsatisfiable in every lua runtime ever, including real luau and
+every executor on the market (they all share the same interpreter-loop
+frame model). verified on the real roblox luau binary: 30+ env variants,
+identical kill every time. the deep battery cannot pass anywhere, by design.
+the armor literally locks the vault for everyone including its own creator.
